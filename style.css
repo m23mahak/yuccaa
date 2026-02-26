@@ -1,0 +1,148 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    
+    font-family: Arial, Helvetica, sans-serif;
+    color: #111;
+    
+    background: url("coffeebg.jpeg") no-repeat center center fixed;
+    background-size: cover;
+}
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 10px;   
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    background-color: transparent;
+}
+
+.nav-links a {
+    margin: 0 14px;
+    text-decoration: none;
+    color: #333;
+    font-size: 14px;
+}
+
+.nav-icons span {
+    margin-left: 15px;
+    font-size: 14px;
+}
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 80px 60px;
+    gap: 80px;
+    background: transparent;
+}
+
+.hero-left {
+    flex: 1;
+}
+
+.hero-left h1 {
+    font-size: 56px;
+    font-weight: 400;
+    line-height: 1.2;
+    max-width: 900px;
+}
+
+.cards {
+    display: flex;
+    gap: 30px;
+    margin-top: 60px;
+}
+
+.card {
+    width: 280px;
+    min-width: 280px;   
+    height: 320px;
+    border-radius: 24px;
+    padding: 30px;
+    background: rgba(255, 255, 255, 0.5);
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+    transition: background 0.4s ease;
+}
+
+.card.dark {
+    background: rgba(0, 0, 0, 0.25);
+    color: white;
+}
+
+.card h3 {
+    font-size: 22px;
+    font-weight: 400;
+}
+
+.card-content {
+    margin-top: 20px;
+    opacity: 0;
+    transform: translateY(25px);
+    transition: all 0.4s ease;
+}
+
+.card-content p {
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 35px;
+}
+
+.card-footer {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.line {
+    height: 2px;
+    width: 100%;
+    background: #000;
+}
+
+.card.dark .line {
+    background: white;
+}
+
+.more {
+    font-size: 14px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.card:hover {
+    background: #fbf8f2;
+}
+
+.card:hover .card-content {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.hero-right img {
+    
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    background: transparent;
+    background-image: url("coffeebg.jpeg");
+    background-size: cover;          
+    background-position: center;     
+    background-repeat: no-repeat;    
+    background-attachment: fixed;
+
+}
